@@ -16,7 +16,7 @@ Lista de pedidos: **[GET]** `/api/orders`
 
 Mostrar um pedido: **[GET]** `/api/orders/1`
 
-Salvar um pedidos: **[POST]** `{
+Salvar um pedido: **[POST]** `{
     "products": [
         {
             "product_id": 1,
@@ -29,6 +29,10 @@ Salvar um pedidos: **[POST]** `{
     ]
 }`
 
-Alterar um pedidos: **[PUT]** `/api/products/1`, payload: `{ "name": "{name}", "description": "{description}", "price": {price} }`
+Cancelar um pedido: **[POST]** `/api/orders/cancel/{idPedido}`
 
-Excluir um pedidos: **[DELETE]** `/api/products/1`
+Adicionar um produto no pedido: **[POST]** `{
+    "product_id": 1,
+    "order_id": 1,
+    "amount": 2
+}`
