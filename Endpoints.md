@@ -1,6 +1,6 @@
 # Produtos
 
-Lista de produtos: **[GET]** `/api/products`
+**Listar produtos disponíveis**: **[GET]** `/api/products`
 
 Mostrar um produto: **[GET]** `/api/products/1`
 
@@ -12,11 +12,11 @@ Excluir um produto: **[DELETE]** `/api/products/1`
 
 # Pedidos (Vendas)
 
-Lista de pedidos: **[GET]** `/api/orders`
+**Consultar vendas realizadas**: **[GET]** `/api/orders`
 
-Mostrar um pedido: **[GET]** `/api/orders/1`
+**Consultar uma venda específica**: **[GET]** `/api/orders/1`
 
-Salvar um pedido: **[POST]** `{
+**Cadastrar nova venda**: **[POST]** `{
     "products": [
         {
             "product_id": 1,
@@ -29,9 +29,9 @@ Salvar um pedido: **[POST]** `{
     ]
 }`
 
-Cancelar um pedido: **[POST]** `/api/orders/cancel/{idPedido}`
+**Cancelar uma venda:** **[POST]** `/api/orders/cancel/{idPedido}`
 
-Adicionar um produto no pedido: **[POST]** `{
+**Cadastrar novas produtos a uma venda**: **[POST]** `{
     "product_id": 1,
     "order_id": 1,
     "amount": 2
